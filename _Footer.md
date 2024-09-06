@@ -1,0 +1,1 @@
+[Quantidade de alunos estrangeiros por nacionalidade_2° Semestre 2023_REV2 1.xlsx](https://github.com/user-attachments/files/16913597/Quantidade.de.alunos.estrangeiros.por.nacionalidade_2.Semestre.2023_REV2.1.xlsx)
